@@ -1,0 +1,28 @@
+# Secrets & credentials (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.token
+*secret*
+*credential*
+.credentials.yaml
+dshmcp-key.txt
+
+# Runtime databases, logs, caches, backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.bak-*
+*.tmp
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db

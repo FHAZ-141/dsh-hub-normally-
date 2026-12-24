@@ -1,0 +1,6 @@
+- id: cua-driver
+  disabled: true
+- id: zafiro-phone
+  disabled: true
+- id: zafiro-tab
+  disabled: true
